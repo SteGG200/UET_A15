@@ -1,94 +1,100 @@
 @import 'tailwindcss';
 
 @font-face {
-  font-family: 'BeaufortforLOL';
-  src: url('/fonts/Beaufort-Regular.ttf') format('truetype');
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
+	font-family: 'BeaufortforLOL';
+	src: url('/fonts/Beaufort-Regular.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
 }
 
 @font-face {
-  font-family: 'BeaufortforLOL';
-  src: url('/fonts/Beaufort-Bold.ttf') format('truetype');
-  font-weight: bold;
-  font-style: normal;
-  font-display: swap;
+	font-family: 'BeaufortforLOL';
+	src: url('/fonts/Beaufort-Bold.ttf') format('truetype');
+	font-weight: bold;
+	font-style: normal;
+	font-display: swap;
 }
 
 @font-face {
-  font-family: 'Spiegel';
-  src: url('/fonts/Spiegel-Regular.woff2') format('woff2');
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
+	font-family: 'Spiegel';
+	src: url('/fonts/Spiegel-Regular.woff2') format('woff2');
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
 }
 
 @font-face {
-  font-family: 'Spiegel';
-  src: url('/fonts/Spiegel-Bold.woff2') format('woff2');
-  font-weight: bold;
-  font-style: normal;
-  font-display: swap;
+	font-family: 'Spiegel';
+	src: url('/fonts/Spiegel-Bold.woff2') format('woff2');
+	font-weight: bold;
+	font-style: normal;
+	font-display: swap;
 }
 
 @theme {
-  --color-lol-dark: #010A13;
-  --color-lol-panel: #0A1428;
-  --color-lol-panel-light: #1E2328;
-  --color-lol-gold: #C89B3C;
-  --color-lol-gold-light: #F0E6D2;
-  --color-lol-gold-hover: #f3c25b;
-  --color-lol-blue: #0397AB;
-  --color-lol-blue-light: #0AC8B9;
-  --color-lol-red: #E84057;
+	--color-lol-dark: #010a13;
+	--color-lol-panel: #0a1428;
+	--color-lol-panel-light: #1e2328;
+	--color-lol-gold: #c89b3c;
+	--color-lol-gold-light: #f0e6d2;
+	--color-lol-gold-hover: #f3c25b;
+	--color-lol-blue: #0397ab;
+	--color-lol-blue-light: #0ac8b9;
+	--color-lol-red: #e84057;
 
-  --font-cinzel: 'BeaufortforLOL', serif;
-  --font-inter: 'Spiegel', sans-serif;
+	--font-cinzel: 'BeaufortforLOL', serif;
+	--font-inter: 'Spiegel', sans-serif;
 }
 
 body {
-  background-color: var(--color-lol-dark);
-  color: var(--color-lol-gold-light);
-  font-family: var(--font-inter);
+	background-color: var(--color-lol-dark);
+	color: var(--color-lol-gold-light);
+	font-family: var(--font-inter);
 }
 
-h1, h2, h3, h4, h5, h6, .font-lol {
-  font-family: var(--font-cinzel);
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-lol {
+	font-family: var(--font-cinzel);
 }
 
 .text-gold {
-  color: var(--color-lol-gold);
+	color: var(--color-lol-gold);
 }
 
 .bg-panel {
-  background-color: var(--color-lol-panel);
+	background-color: var(--color-lol-panel);
 }
 
 .bg-panel-light {
-  background-color: var(--color-lol-panel-light);
+	background-color: var(--color-lol-panel-light);
 }
 
 .border-gold {
-  border-color: var(--color-lol-gold);
+	border-color: var(--color-lol-gold);
 }
 
 .hover-glow:hover {
-  box-shadow: 0 0 10px var(--color-lol-gold);
-  border-color: var(--color-lol-gold-hover);
+	box-shadow: 0 0 10px var(--color-lol-gold);
+	border-color: var(--color-lol-gold-hover);
 }
 
 /* Custom Scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
+	width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: var(--color-lol-dark);
+	background: var(--color-lol-dark);
 }
 ::-webkit-scrollbar-thumb {
-  background: var(--color-lol-panel-light);
-  border: 1px solid var(--color-lol-gold);
+	background: var(--color-lol-panel-light);
+	border: 1px solid var(--color-lol-gold);
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--color-lol-gold);
+	background: var(--color-lol-gold);
 }

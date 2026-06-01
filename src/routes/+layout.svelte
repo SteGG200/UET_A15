@@ -6,13 +6,13 @@
 </script>
 
 <svelte:head>
-  <title>Portfolio - Nguyễn Hòa Bình</title>
+	<title>Portfolio - Nguyễn Hòa Bình</title>
 </svelte:head>
 
-<div class="min-h-screen flex flex-col bg-lol-dark text-lol-gold-light">
-  <Navbar />
-  
-  <main class="flex-grow">
-    {@render children()}
-  </main>
+<div class="flex min-h-screen flex-col bg-lol-dark text-lol-gold-light">
+	<Navbar />
+
+	<main class="flex-grow">
+		{@render children()}
+	</main>
 </div>
